@@ -2,7 +2,7 @@
 
 Esta es una aplicacion pequeña de lista de tareas. Permite a los usuarios anadir, completar y guardar sus pendientes en el navegador gracias al uso de `localStorage`.
 
-El proyecto esta basado con **HTML, CSS y JavaScript**.
+La aplicacion esta basado con **HTML, CSS y JavaScript**.
 
 ---
 
